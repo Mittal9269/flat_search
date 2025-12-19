@@ -1,0 +1,16 @@
+# Reddit API
+praw==7.7.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Task scheduling
+schedule==1.2.0
+
+# Data handling
+requests==2.31.0
+
+# Facebook scraping (Phase 2)
+selenium==4.16.0
+beautifulsoup4==4.12.2
+webdriver-manager==4.0.1
